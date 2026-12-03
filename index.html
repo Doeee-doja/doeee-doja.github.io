@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Doeee-doja 的个人主页。河海大学物联网工程本科在读，项目涉及个性化学习资源生成与多源学生行为分析。">
+  <meta name="theme-color" content="#fbfcf8">
+  <title>Doeee-doja · 个人主页</title>
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="shell mast">
+    <a href="#top" class="brand"><i class="mark" aria-hidden="true"></i>Doeee-doja</a>
+    <nav aria-label="主导航">
+      <a href="#projects">项目经历</a><a href="#education">教育经历</a>
+      <a class="github" href="https://github.com/Doeee-doja">GitHub</a>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="intro">
+        <p class="affiliation"><span aria-hidden="true"></span>河海大学 · 物联网工程</p>
+        <h1 id="intro-title">Doeee-doja</h1>
+        <p class="bio">我在河海大学学习物联网工程。我的两个竞赛项目都与教育有关：一个为学生生成学习材料，另一个帮助辅导员读懂学业轨迹。</p>
+        <div class="actions"><a class="primary" href="#projects">浏览项目</a><a class="secondary" href="#education">查看教育经历</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><img src="./assets/mesh.webp" width="1000" height="670" alt=""></div>
+    </section>
+    <section id="projects" class="section" aria-labelledby="project-title">
+      <div class="section-head"><h2 id="project-title">项目经历</h2><span lang="en">Selected projects</span></div>
+      <div class="projects">
+        <article class="project blue">
+          <div class="illustration graph" aria-hidden="true">
+            <div class="node left">学习画像</div>
+            <div class="hub"><i></i><i></i><i></i></div>
+            <div class="output-nodes"><span>课程讲义</span><span>分步练习</span><span>学习路径</span></div>
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M18 50 H83 M50 50 C64 50 62 19 72 19 H83 M50 50 C64 50 62 81 72 81 H83"/></svg>
+          </div>
+          <div class="card-body">
+            <p class="context">中国软件杯 <span>/</span> A3 赛题</p>
+            <h3 lang="en">triple U</h3>
+            <p>同样是学习 Transformer，有人需要先弄懂张量维度，有人已经可以调试注意力机制。系统结合课程资料和学生画像，为两类学生安排不同的讲解、练习与复习路径。</p>
+            <ul class="tags" aria-label="项目技术"><li>多智能体协作</li><li>知识图谱</li><li>FastAPI</li></ul>
+            <details><summary>项目细节</summary><dl>
+              <dt>资源生成</dt><dd>规划、讲解和练习智能体分工处理同一个学习请求，结合课程知识库生成讲义、思维导图和练习题。</dd>
+              <dt>学习反馈</dt><dd>系统根据练习结果更新薄弱知识点。学生可以从错题进入变式练习，教师可以查看班级学情和个人学习进度。</dd>
+              <dt>工程实现</dt><dd>Vue 3 构建交互界面，FastAPI 提供后端服务，ChromaDB 检索课程片段，为生成内容提供依据。</dd>
+            </dl></details>
+          </div>
+        </article>
+        <article class="project gold">
+          <div class="illustration trajectory" aria-hidden="true">
+            <span class="plot-label">学业轨迹示意</span>
+            <svg viewBox="0 0 500 132" preserveAspectRatio="none">
+              <path class="guide" d="M0 40H500 M0 72H500 M0 104H500"/>
+              <path class="fill" d="M0 100 C46 104 63 49 99 55 S161 97 192 86 S244 29 276 44 S321 79 350 62 S404 10 434 24 S480 29 500 11 V132H0Z"/>
+              <path class="line" d="M0 100 C46 104 63 49 99 55 S161 97 192 86 S244 29 276 44 S321 79 350 62 S404 10 434 24 S480 29 500 11"/>
+              <g class="points"><circle cx="99" cy="55" r="5"/><circle cx="192" cy="86" r="5"/><circle cx="276" cy="44" r="5"/><circle cx="350" cy="62" r="5"/><circle cx="434" cy="24" r="5"/></g>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="context">中国大学生服务外包创新创业大赛 <span>/</span> A14 赛题</p>
+            <h3>学行智析</h3>
+            <p>一次成绩波动，很难说明学生是否需要帮助。项目把成绩、考勤和校园行为记录按时间对齐，识别持续变化的学业状态，供辅导员回看转折点前后的记录。</p>
+            <ul class="tags" aria-label="项目技术"><li>多源数据融合</li><li>隐马尔可夫模型</li><li>SHAP</li></ul>
+            <details><summary>项目细节</summary><dl>
+              <dt>行为画像</dt><dd>整合 27 张源表，从学习、成果、健康、社交和探索五个方面描述学生在不同阶段的表现。</dd>
+              <dt>轨迹分析</dt><dd>用隐马尔可夫模型与 Viterbi 算法识别学业状态的变化，帮助辅导员从连续的行为记录中定位值得关注的时间段。</dd>
+              <dt>解释与干预</dt><dd>用 SHAP 呈现影响模型判断的特征，并结合知识库生成个性化报告，供辅导员核查和安排后续沟通。</dd>
+            </dl></details>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="education" class="section education" aria-labelledby="education-title">
+      <div class="section-head"><h2 id="education-title">教育经历</h2><span lang="en">Education</span></div>
+      <div class="edu-row"><div class="date"><time datetime="2023-09">2023.09</time> — <time datetime="2027-06">2027.06</time></div><div><h3>河海大学</h3><p>物联网工程 · 本科</p></div><span class="state">在读，预计 2027 年 6 月毕业</span></div>
+      <div class="edu-row"><div class="date"><time datetime="2027-09">2027.09</time> 起</div><div><h3>同济大学</h3><p>智能科学与技术 · 博士</p></div><span class="state planned">计划入学</span></div>
+    </section>
+  </main>
+  <footer class="shell"><span>Doeee-doja · 个人主页</span><a href="#top">回到顶部</a></footer>
+</body>
+</html>
