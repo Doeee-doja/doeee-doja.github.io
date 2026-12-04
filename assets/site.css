@@ -66,7 +66,8 @@ summary { width: fit-content; padding-block: .55rem; min-height: 44px; font-size
 .awards strong { margin-left: auto; font-weight: 600; font-size: .93rem; color: #75502f; }
 .pending,.hobbies { border-top: 1px solid var(--rule); padding: 1.15rem 0 0; }
 .pending { color: var(--muted); }
-.hobbies { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; }
+.hobbies { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.hobbies .music { grid-column: 1 / -1; }
 .hobbies dt { font-weight: 650; } .hobbies dd { color: var(--muted); margin-top: .35rem; }
 footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding: .65rem 0; }
 @media (max-width: 760px) {
@@ -82,7 +83,7 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding: .65rem 0;
   .row { grid-template-columns: 1fr; gap: .42rem; } .side { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .55rem; }
   .side p { max-width: none; } .side span,.side small { margin: 0; } .note { margin-left: .3rem; }
   .awards li { gap: .15rem .52rem; } .awards li strong { margin-left: 0; }
-  .hobbies { grid-template-columns: 1fr; gap: .65rem; } .hobbies div { display: flex; gap: 1.1rem; } .hobbies dd { margin: 0; }
+  .hobbies { grid-template-columns: 1fr; gap: .65rem; } .hobbies div { display: grid; grid-template-columns: 5em minmax(0,1fr); gap: .75rem; } .hobbies dd { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
