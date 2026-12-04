@@ -1,4 +1,4 @@
-# Doeee-doja 的个人主页
+# Doeee-dejaster 的个人主页
 
 中文求职与升学作品集，面向 GitHub Pages，使用静态 HTML 和 CSS。
 
