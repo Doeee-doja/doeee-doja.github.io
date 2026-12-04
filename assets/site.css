@@ -64,6 +64,9 @@ summary { width: fit-content; padding-block: .55rem; min-height: 44px; font-size
 .awards li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .12rem .8rem; padding: .42rem 0; border-bottom: 1px dotted var(--rule); }
 .awards li:last-child { border: 0; } .awards li:first-child { padding-top: .18rem; }
 .awards strong { margin-left: auto; font-weight: 600; font-size: .93rem; color: #75502f; }
+.campus-awards li { display: grid; grid-template-columns: 8rem minmax(0,1fr) 4.5rem; }
+.campus-awards strong { margin: 0; }
+.campus-awards .school { color: var(--muted); font-size: .88rem; text-align: right; }
 .pending,.hobbies { border-top: 1px solid var(--rule); padding: 1.15rem 0 0; }
 .pending { color: var(--muted); }
 .hobbies { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
@@ -83,6 +86,8 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding: .65rem 0;
   .row { grid-template-columns: 1fr; gap: .42rem; } .side { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .55rem; }
   .side p { max-width: none; } .side span,.side small { margin: 0; } .note { margin-left: .3rem; }
   .awards li { gap: .15rem .52rem; } .awards li strong { margin-left: 0; }
+  .campus-awards li { grid-template-columns: 7rem minmax(0,1fr); }
+  .campus-awards .school { grid-column: 2; text-align: left; }
   .hobbies { grid-template-columns: 1fr; gap: .65rem; } .hobbies div { display: grid; grid-template-columns: 5em minmax(0,1fr); gap: .75rem; } .hobbies dd { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
